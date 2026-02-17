@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PhishGuard – URL Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>PhishGuard</h1>
+    <p class="sub">Paste a link. Get a risk score + reasons.</p>
+
+    <div class="row">
+      <input id="urlInput" type="text" placeholder="https://example.com/login" />
+      <button id="analyzeBtn">Analyze</button>
+    </div>
+
+    <section id="out" class="out hidden">
+      <div class="scoreRow">
+        <div>
+          <div class="label">Risk score</div>
+          <div id="score" class="score">0/100</div>
+
+          <div class="barWrap">
+            <div id="bar" class="bar"></div>
+          </div>
+
+          <div id="verdict" class="verdict">—</div>
+        </div>
+      </div>
+
+      <div class="label">Reasons</div>
+      <ul id="reasons" class="reasons"></ul>
+
+      <div class="label">Domain</div>
+      <div id="domain" class="domainBox">—</div>
+<p class="domainTip">This is the actual domain. Always verify it carefully.</p>
+<div class="label">SSL</div>
+<pre id="ssl" class="parsed">—</pre>
+
+      <div class="label">Parsed</div>
+      <pre id="parsed" class="parsed"></pre>
+    </section>
+
+    <p class="foot">Tip: Always double-check the domain name before logging in.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
